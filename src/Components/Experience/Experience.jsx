@@ -5,6 +5,7 @@ import orgImage from '../../assets/ORGANIZATION.png'
 import dewanActivityImg from '../../assets/activities/dewan-ambalan-activity.jpg'
 import tunasMudaImg from '../../assets/activities/tunas-muda-2025.jpg'
 import jhicActivityImg from '../../assets/activities/jhic-activity-2026.jpg'
+import opsiActivityImg from '../../assets/activities/opsi-2026.jpg'
 import melonDashImg from '../../assets/MELON.png'
 import lksCertImg from '../../assets/certificates/lks-2026.jpg'
 import jhicCertImg from '../../assets/certificates/jhic-2026.jpg'
@@ -96,16 +97,27 @@ const EXPERIENCES = [
       'Lolos seleksi proposal penelitian nasional OPSI melalui HydroVision AI, merancang sistem pemantauan hidroponik otomatis bertenaga surya dengan telemetri ESP32 dan computer vision.',
     year: '2026',
     Icon: FlaskConical,
-    previewSrc: melonDashImg,
-    previewLabel: 'Foto Sistem',
+    previewSrc: opsiActivityImg,
+    previewLabel: 'Poster & Sistem',
     media: [
+      {
+        src: opsiActivityImg,
+        title: 'OPSI 2026 Puspresnas — Lolos Review Proposal & Tahap Penelitian',
+        subtitle: 'SMK Telkom Purwokerto · Bidang Fisika Terapan & Rekayasa',
+        category: 'Riset · Nasional',
+        year: '2026',
+        detail: 'Pengumuman resmi 3 tim SMK Telkom Purwokerto yang lolos review proposal dan lanjut ke tahap penelitian OPSI 2026 (1/2).',
+        badgeText: 'Poster Pengumuman',
+        kind: 'activity',
+        isPlaceholder: false,
+      },
       {
         src: melonDashImg,
         title: 'HydroVision AI — Dashboard Hidroponik Pintar & Telemetri YOLO',
         subtitle: 'OPSI Fisika Terapan & Rekayasa · Ketua Peneliti & Engineer IoT',
         category: 'Riset · Nasional',
         year: '2026',
-        detail: 'Tampilan sistem pemantauan pH, EC nutrisi, deteksi kamera YOLO, dan kontrol pompa berbasis ESP32.',
+        detail: 'Tampilan sistem pemantauan pH, EC nutrisi, deteksi kamera YOLO, dan kontrol pompa berbasis ESP32 (2/2).',
         badgeText: 'Dokumentasi Sistem',
         kind: 'activity',
         isPlaceholder: false,
@@ -465,7 +477,7 @@ export default function Experience() {
               />
               <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-slate-950/75 text-white text-[10px] font-bold uppercase tracking-wider backdrop-blur flex items-center gap-1.5 border border-white/15">
                 <ShieldCheck className="w-3 h-3 text-emerald-400" />
-                5 Galeri Pilihan
+                {EXPERIENCES[0].media.length + EXPERIENCES[1].media.length + EXPERIENCES[2].media.length} Galeri Pilihan
               </div>
               <div className="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/95 via-slate-950/65 to-transparent">
                 <p className="text-blue-400 text-[11px] font-bold tracking-widest uppercase mb-1">
